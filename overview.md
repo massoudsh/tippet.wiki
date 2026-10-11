@@ -27,7 +27,7 @@ Next.js 14 (App Router, TypeScript) + Prisma + PostgreSQL (pgvector) + Tailwind 
 ## وضعیت فعلی کد
 اسکلت و لایه دامنه در `web/` جلو رفته است: `schema.prisma` کامل (بدون ستون‌های embedding که فعلاً
 comment‌اند)، APIهای OTP/آیتم/پروفایل سلیقه/تعامل، و UI تقریباً production برای همه مسیرهای
-کاربر‌محور با تم Graphite/VibeFarsi و پوسته مشترک (`AppShell` + ناوبری پایین). جزئیات صفحات و دکمه‌ها
+کاربر‌محور با تم شیشه‌ای Turquoise/VibeFarsi و پوسته مشترک (`AppShell` + ناوبری پایین). جزئیات صفحات و دکمه‌ها
 در [[concepts/frontend-ui]].
 
 `RecommendationService` هنوز برای embedding کامل stub است؛ رتبه‌بندی فید فعلی rule-based روی پروفایل

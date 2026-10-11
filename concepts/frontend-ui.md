@@ -1,8 +1,9 @@
 # فرانت‌اند و UI
 
 ## جهت طراحی
-- فارسی، RTL، تم **Graphite** از VibeFarsi (`lang="fa" dir="rtl"`).
-- توکن‌ها در `web/src/app/globals.css`؛ نگاشت Tailwind در `web/tailwind.config.ts`.
+- فارسی، RTL، تم **Turquoise (فیروزه)** از VibeFarsi — glassmorphism (`lang="fa" dir="rtl"`).
+- توکن‌ها در `web/src/app/globals.css` (سطح نیمه‌شفاف، `backdrop-filter`، گرادیان پس‌زمینه، Noto Kufi برای display)؛ نگاشت Tailwind در `web/tailwind.config.ts`.
+- utilityهای شیشه: `surface-glass` / `surface-glass-strong` روی کارت، هدر، ناوبری پایین.
 - اعداد و تومان از `web/src/lib/utils.ts` (`fa`, `faNumber`, `formatToman`, `faPercent`).
 - کامپوننت‌های مشترک در `web/src/components/` (بدون وابستگی lucide؛ آیکون‌های ضروری با متن/علامت).
 

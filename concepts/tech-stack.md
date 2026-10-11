@@ -5,7 +5,7 @@
 | فرانت‌اند + بک‌اند | Next.js 14 App Router, TypeScript | یک‌پارچه برای MVP سریع، بدون دو سرویس جدا |
 | دیتابیس | PostgreSQL + pgvector | جست‌وجوی شباهت برداری سلیقه↔آیتم |
 | ORM | Prisma | `web/prisma/schema.prisma`; `previewFeatures = ["postgresqlExtensions"]` برای pgvector |
-| استایل | Tailwind CSS + تم Graphite (VibeFarsi)، RTL کامل | فونت Vazirmatn، توکن‌های CSS، کامپوننت‌های `web/src/components` — [[concepts/frontend-ui]] |
+| استایل | Tailwind CSS + تم Turquoise شیشه‌ای (VibeFarsi)، RTL کامل | Vazirmatn + Noto Kufi، توکن‌های glass، کامپوننت‌های `web/src/components` — [[concepts/frontend-ui]] |
 | تصاویر | Object Storage (S3-compatible/آروان‌کلود) | مشخص می‌شود در فاز بعد |
 | AI | لایه انتزاعی `AIPipelineClient` | provider قابل تعویض |
 | تست | Vitest (`web/vitest.config.ts`) | تست منطق خالص دامنه بدون دیتابیس |

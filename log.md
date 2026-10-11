@@ -1,6 +1,22 @@
 # Log
 
-## [2026-10-11] update | صیقل production UI برای همه مسیرهای `web/src/app`: تم Graphite/VibeFarsi، `AppShell`/ناوبری، کامپوننت‌های مشترک، empty/loading/error/coming-soon؛ صفحه جدید [[concepts/frontend-ui]]؛ به‌روزرسانی [[overview]] / [[index]] / [[concepts/tech-stack]]
+## [2026-10-11] update | انتقال UI به تم شیشه‌ای Turquoise (VibeFarsi): توکن‌های glass، `surface-glass`، هدر/ناوبری مات، کارت‌ها و لندینگ؛ به‌روزرسانی [[concepts/frontend-ui]] / [[overview]] / [[index]] / [[concepts/tech-stack]]
+
+## [2026-10-11] update | کامل‌شدن کنترل تغییر گروهی وضعیت فروشنده: endpoint و پنل اکنون همهٔ وضعیت‌های `ACTIVE`، `RESERVED`، `SOLD` و `REMOVED` را با همان گزارش نتیجهٔ جزئی پشتیبانی می‌کنند؛ ثبت قرارداد در [[entities/seller]].
+
+## [2026-10-11] update | تکمیل دادهٔ سنجه‌های لانچ: بازشدن صفحهٔ آیتم تعامل `VIEW` و کلیک روی هر راه تماس فروشنده `CONTACT_SELLER` را ثبت می‌کند، بدون مسدودکردن مسیر تماس؛ ثبت قرارداد در [[entities/item]] و [[concepts/frontend-ui]].
+
+## [2026-10-11] update | جایگزینی داشبوردهای نمونه با aggregateهای فقط‌خواندنی پایگاه داده: `/metrics` تعداد آگهی، کاربر، وضعیت‌های فعال/فروخته، دسته‌ها و نرخ تعامل واقعی را نمایش می‌دهد و `/expansion` امتیاز بازار را از عرضه، تعامل و فروشندگان یکتای واقعی می‌سازد؛ ثبت قرارداد در [[concepts/frontend-ui]].
+
+## [2026-10-11] update | تکمیل تماس فروشنده برای آگهی‌های واقعی: فیلدهای اختیاری `contactPhone`، `whatsappUrl` و `telegramUrl` در `User` با migration و API احرازشده ذخیره می‌شوند؛ `/items/[id]` پیوندهای موجود را نمایش می‌دهد و نبود واتساپ/تلگرام را صریحاً غیرفعال نشان می‌دهد. ثبت قرارداد در [[entities/item]] و [[entities/seller]].
+
+## [2026-10-11] update | ارتقای پیش‌نمایش‌های فاز ۳ در `/checkout` و `/chat`: مراحل روشن، CTAهای بازگشت، حالت‌های غیرفعال و متن صریحِ بدون پرداخت یا ارسال واقعی؛ افزودن [[concepts/frontend-ui]] برای قرارداد مشترک ComingSoonBanner و دسترس‌پذیری.
+
+## [2026-10-11] update | تبدیل `/ingestion` به جریان ورود دستیِ URL-یار: بررسی نشست و redirect ورود، اعتبارسنجی Zod، آپلود تصویر و ثبت با API آیتم، همراه با حالت‌های loading/error/success؛ URL منبع فعلاً scrape یا ذخیره نمی‌شود. ثبت قرارداد در [[entities/item]] و [[concepts/frontend-ui]]
+
+## [2026-10-11] update | پیاده‌سازی رتبه‌بندی قواعدی فید با وزن‌های دسته، رنگ، سایز، بودجهٔ تدریجی و تازگی؛ افزودن تست و حالت‌های loading/error در `/feed` و مستندسازی فرمول در [[concepts/ai-discovery]]
+
+## [2026-10-11] update | افزودن تغییر گروهی وضعیت آگهی‌های فروشنده با endpoint احرازشده، اعتبارسنجی UUID و گزارش نتیجهٔ جزئی؛ ثبت قرارداد در [[entities/seller]]، [[entities/item]] و [[concepts/frontend-ui]]
 
 ## [2026-09-19] update | اولین اجرای واقعی CI روی PR #۲۴ سبز شد (۹/۹ گام: install → prisma generate → lint → type-check → test → build)؛ ثبت نتیجه در [[concepts/tech-stack]] و [[overview]] — یعنی `prisma generate` با فلگ `postgresqlExtensions` و `next build` روی اسکلت فعلی تأیید شدند
 
